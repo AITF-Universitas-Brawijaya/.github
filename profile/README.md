@@ -1,12 +1,3 @@
-## Hi there 👋
+## About
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+AI Talent Factory (AITF) is an initiative by the Indonesian Ministry of Communication and Digital Affairs under the Digital Talent Scholarship (DTS), aligned with the National AI Roadmap, aimed at developing capable and sustainable AI practitioners. In 2025, Universitas Brawijaya Malang became the first university to collaborate in implementing the program, marking a strategic partnership between government and academia. AITF focuses on advanced AI technologies such as Large Language Models (LLMs), model fine-tuning, Retrieval Augmented Generation (RAG), and AI agents, delivered through hands-on learning and expert mentorship to prepare participants to solve real-world challenges and contribute to Indonesia’s AI ecosystem toward the vision of Indonesia Emas 2045.
